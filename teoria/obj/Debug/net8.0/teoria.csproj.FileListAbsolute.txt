@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\bin\Debug\net8.0\teoria.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\bin\Debug\net8.0\teoria.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\bin\Debug\net8.0\teoria.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\bin\Debug\net8.0\teoria.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\bin\Debug\net8.0\teoria.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\refint\teoria.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\teoria.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\09_Petle_wstep\source_code\teoria\obj\Debug\net8.0\ref\teoria.dll
